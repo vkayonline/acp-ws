@@ -1,0 +1,47 @@
+{
+  "name": "@vkayonline/acp-ws-gateway",
+  "version": "0.1.0",
+  "description": "WebSocket gateway that discovers ACP agents from the agent registry, spawns them as subprocesses, and relays their stdio JSON-RPC traffic to WebSocket clients, with token auth and session resumption.",
+  "keywords": [
+    "acp",
+    "agent-client-protocol",
+    "websocket",
+    "gateway",
+    "registry"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vkayonline/acp-ws.git",
+    "directory": "packages/gateway"
+  },
+  "homepage": "https://github.com/vkayonline/acp-ws/tree/main/packages/gateway#readme",
+  "bugs": {
+    "url": "https://github.com/vkayonline/acp-ws/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "acp-ws-gateway": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "cross-spawn": "^7.0.6",
+    "ws": "^8.18.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/cross-spawn": "^6.0.6",
+    "@types/node": "^22.9.0",
+    "@types/ws": "^8.5.13"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "acp-ws-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "gateway": "node server/dev-gateway.mjs"
+  },
+  "dependencies": {
+    "@vkayonline/acp-ws-client": "^0.1.0",
+    "@vkayonline/acp-ws-gateway": "^0.1.0"
+  },
+  "devDependencies": {
+    "vite": "^8.1.4"
+  }
+}

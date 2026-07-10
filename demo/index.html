@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>acp-ws demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    #agentList { list-style: none; padding: 0; }
+    #agentList li { margin-bottom: 0.5rem; }
+    #log { white-space: pre-wrap; border: 1px solid #ccc; padding: 8px; height: 220px; overflow: auto; font-family: monospace; font-size: 0.85rem; }
+    #gatewayUrl { width: 280px; }
+  </style>
+</head>
+<body>
+  <h1>acp-ws demo</h1>
+  <p>
+    <label>Gateway URL <input id="gatewayUrl" value="http://127.0.0.1:8787" /></label>
+    <button id="discoverBtn">Discover agents</button>
+  </p>
+  <ul id="agentList"></ul>
+
+  <div id="chat" style="display: none">
+    <div id="log"></div>
+    <p>
+      <input id="promptInput" placeholder="Say something" style="width: 320px" />
+      <button id="sendBtn">Send</button>
+    </p>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

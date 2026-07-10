@@ -1,0 +1,39 @@
+{
+  "name": "@vkayonline/acp-ws-client",
+  "version": "0.1.0",
+  "description": "Browser/Node client for discovering ACP agents behind an acp-ws gateway and connecting to them over WebSocket, with auto-reconnect and session resumption.",
+  "keywords": [
+    "acp",
+    "agent-client-protocol",
+    "websocket",
+    "client"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vkayonline/acp-ws.git",
+    "directory": "packages/client"
+  },
+  "homepage": "https://github.com/vkayonline/acp-ws/tree/main/packages/client#readme",
+  "bugs": {
+    "url": "https://github.com/vkayonline/acp-ws/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@vkayonline/acp-ws-gateway": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0"
+  }
+}
